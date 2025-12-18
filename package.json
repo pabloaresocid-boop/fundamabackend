@@ -1,0 +1,16 @@
+{
+  "name": "fundama-backend",
+  "version": "1.0.0",
+  "description": "Backend para tienda Fundama",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "axios": "^1.7.7",
+    "stripe": "^16.3.0",
+    "dotenv": "^16.4.5"
+  }
+}
